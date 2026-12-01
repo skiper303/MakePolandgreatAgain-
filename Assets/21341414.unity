@@ -132,8 +132,9 @@ GameObject:
   - component: {fileID: 828743957}
   - component: {fileID: 828743960}
   - component: {fileID: 828743961}
+  - component: {fileID: 828743962}
   m_Layer: 0
-  m_Name: Capsule
+  m_Name: Player
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -220,12 +221,12 @@ SpriteRenderer:
   m_SortingLayerID: 0
   m_SortingLayer: 0
   m_SortingOrder: 0
-  m_Sprite: {fileID: -168421969075237668, guid: ea9e960d79bbe30458d4395cd762ae44, type: 3}
+  m_Sprite: {fileID: -8361285775392932960, guid: 9df267500a9adac4e90ea2fa5c1a72b4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 1, y: 2}
+  m_Size: {x: 8.34, y: 10.24}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -286,6 +287,24 @@ Rigidbody2D:
   m_SleepingMode: 1
   m_CollisionDetection: 0
   m_Constraints: 0
+--- !u!114 &828743962
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 828743956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4ae32916dbd0efb4b9ac7b7d2841fd62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  buildingPrefab: {fileID: 7793848271964829100, guid: d0eaa43cf70f4a6488f079e2c7734384, type: 3}
+  gridSize: 1
+  buildingSize: {x: 1, y: 1}
+  blockingLayers:
+    serializedVersion: 2
+    m_Bits: 0
 --- !u!1 &1372393323
 GameObject:
   m_ObjectHideFlags: 0
