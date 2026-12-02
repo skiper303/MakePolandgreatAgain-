@@ -7,6 +7,7 @@ public class BuildingPlacer : MonoBehaviour
     [SerializeField] private float gridSize = 1f;                // 0 = bez siatki
     [SerializeField] private Vector2 buildingSize = Vector2.one;  // rozmiar do sprawdzania kolizji
     [SerializeField] private LayerMask blockingLayers;            // warstwa z budynkami/przeszkodami
+    [SerializeField] private float gap = 1f;
 
     private Camera cam;
     private GameObject ghost;
@@ -72,7 +73,8 @@ public class BuildingPlacer : MonoBehaviour
 
     bool CanPlace(Vector2 pos)
     {
-        return Physics2D.OverlapBox(pos, buildingSize * 0.9f, 0f, blockingLayers) == null;
+        Vector2 checkSize = buildingSize + Vector2.one * (gap * 2f) - Vector2.one * 0.1f;
+        return Physics2D.OverlapBox(pos, checkSize, 0f, blockingLayers) == null;
     }
 
     void SetGhostColor(Color c)
