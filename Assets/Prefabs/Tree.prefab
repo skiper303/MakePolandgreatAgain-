@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 6665237053217399186}
   - component: {fileID: 1475891314783845276}
   - component: {fileID: 7599427069648219621}
+  - component: {fileID: 8258954450208560658}
   m_Layer: 6
   m_Name: Tree
   m_TagString: Untagged
@@ -134,3 +135,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 1}
   m_EdgeRadius: 0
+--- !u!114 &8258954450208560658
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3472842951602520996}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dbb1d491909a4674db08469bc91688a1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  hitsToChop: 3
+  woodDrop: 1

@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.EventSystems;
 
 public class BuildingPlacer : MonoBehaviour
@@ -8,6 +8,8 @@ public class BuildingPlacer : MonoBehaviour
     [SerializeField] private Vector2 buildingSize = Vector2.one;  // rozmiar do sprawdzania kolizji
     [SerializeField] private LayerMask blockingLayers;            // warstwa z budynkami/przeszkodami
     [SerializeField] private float gap = 1f;
+
+    public bool IsBuilding => buildMode;
 
     private Camera cam;
     private GameObject ghost;

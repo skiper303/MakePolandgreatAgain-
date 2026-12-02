@@ -134,6 +134,7 @@ GameObject:
   - component: {fileID: 828743961}
   - component: {fileID: 828743962}
   - component: {fileID: 828743963}
+  - component: {fileID: 828743964}
   m_Layer: 0
   m_Name: Player
   m_TagString: Untagged
@@ -319,6 +320,19 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8643f56fb87852d4ca6cbd7267100b75, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+--- !u!114 &828743964
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 828743956}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 025a4e72daaa25e4fb0303705aee6e05, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  range: 2
 --- !u!1 &1372393323
 GameObject:
   m_ObjectHideFlags: 0
@@ -456,9 +470,64 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1827108950
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1827108951}
+  - component: {fileID: 1827108952}
+  m_Layer: 0
+  m_Name: TreeSpawner
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1827108951
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827108950}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 1.6044171, y: 1.3560745, z: -0.07407499}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1827108952
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1827108950}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bdd182c49b5665145ae46b4211a6faee, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  treePrefab: {fileID: 3472842951602520996, guid: 42290be85393d2c45909101e69df4018, type: 3}
+  treeCount: 10
+  areaCenter: {x: 0, y: 0}
+  areaSize: {x: 30, y: 20}
+  minDistance: 1.5
+  blockingLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  player: {fileID: 0}
+  playerSafeRadius: 2
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
   - {fileID: 1372393327}
   - {fileID: 828743959}
+  - {fileID: 1827108951}
